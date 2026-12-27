@@ -1,10 +1,13 @@
 {
-  "code": 25,
-  "name": "0.19",
-  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.19.apk",
-  "sha256": "a993c3f610b4154179d3a75931640a6959f23c88d20968526d84171593bc97e4",
-  "size": 75936152,
+  "code": 26,
+  "name": "0.19.1",
+  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.19.1.apk",
+  "sha256": "28dc5d3e4b1161fe4fc543728aa57d20ef255e9399dec829091a42a194814b88",
+  "size": 75952528,
   "news": [
-    "Updates direkt in der App, ohne Browser"
+    "Outlook öffnet den Posteingang statt der Werbeseite",
+    "hm.edu führt direkt zur Anmeldung der Hochschule, weiße Seiten werden erkannt",
+    "Google: die genaue Antwort steht beim Verbinden im Fenster",
+    "Taste „Zum Posteingang“"
   ]
 }
