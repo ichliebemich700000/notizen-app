@@ -1,11 +1,11 @@
 {
-  "code": 27,
-  "name": "0.19.2",
-  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.19.2.apk",
-  "sha256": "830a3e5c86ec18db0495d62b680bab6d38fccfc672e35444d7a143bbf6f210e9",
-  "size": 75952960,
+  "code": 28,
+  "name": "0.19.3",
+  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.19.3.apk",
+  "sha256": "37c5e5d77ae53332831ef5e825cb49b1cffe49c768780594bce1812eb316d649",
+  "size": 75952964,
   "news": [
-    "Zoom-Links aus WhatsApp gehen neben der Notiz auf, nach einer einmaligen Freigabe",
-    "Outlook, hm.edu und Google: Korrekturen aus 0.19.1"
+    "Der leere Rechner ist behoben",
+    "Dieselbe Ursache bei hm.edu, Outlook und Vorlesungen beseitigt"
   ]
 }
