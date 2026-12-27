@@ -1,13 +1,11 @@
 {
-  "code": 26,
-  "name": "0.19.1",
-  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.19.1.apk",
-  "sha256": "28dc5d3e4b1161fe4fc543728aa57d20ef255e9399dec829091a42a194814b88",
-  "size": 75952528,
+  "code": 27,
+  "name": "0.19.2",
+  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.19.2.apk",
+  "sha256": "830a3e5c86ec18db0495d62b680bab6d38fccfc672e35444d7a143bbf6f210e9",
+  "size": 75952960,
   "news": [
-    "Outlook öffnet den Posteingang statt der Werbeseite",
-    "hm.edu führt direkt zur Anmeldung der Hochschule, weiße Seiten werden erkannt",
-    "Google: die genaue Antwort steht beim Verbinden im Fenster",
-    "Taste „Zum Posteingang“"
+    "Zoom-Links aus WhatsApp gehen neben der Notiz auf, nach einer einmaligen Freigabe",
+    "Outlook, hm.edu und Google: Korrekturen aus 0.19.1"
   ]
 }
