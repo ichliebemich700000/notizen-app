@@ -1,11 +1,14 @@
 {
-  "code": 28,
-  "name": "0.19.3",
-  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.19.3.apk",
-  "sha256": "37c5e5d77ae53332831ef5e825cb49b1cffe49c768780594bce1812eb316d649",
-  "size": 75952964,
+  "code": 29,
+  "name": "0.19.4",
+  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.19.4.apk",
+  "sha256": "89fe0e0159f9489b4e8521c14f07a73b4ded7b9336c23b59d0b8773b456c9f04",
+  "size": 76002112,
   "news": [
-    "Der leere Rechner ist behoben",
-    "Dieselbe Ursache bei hm.edu, Outlook und Vorlesungen beseitigt"
+    "Vorlesungsfenster in Höhe, Breite und Lage einstellbar",
+    "Zoom-Meetings direkt starten",
+    "Neue Fassungen ersetzen alte Notizen von selbst",
+    "Neue Dateien landen im passenden Ordner",
+    "Drei-Punkte-Menüs als Kacheln"
   ]
 }
