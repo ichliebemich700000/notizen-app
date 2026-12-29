@@ -1,14 +1,15 @@
 {
-  "code": 33,
-  "name": "0.22",
-  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.22.apk",
-  "sha256": "f56659c06e41d5086054355396500e6dc64bc769ea9f206f918177be6e348e1c",
-  "size": 52687259,
+  "code": 34,
+  "name": "0.23",
+  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.23.apk",
+  "sha256": "4e3aa193eb324e02bb39e17cd300b625188c9b5a3415df585c75b7d6f95e8ee8",
+  "size": 52743279,
   "news": [
-    "Excel, Word und PowerPoint mit anderen gleichzeitig bearbeiten, per Link im Browser",
-    "31 neue Animationen in der ganzen App",
-    "Meeresrauschen, Kaminfeuer und Nacht im Fokus-Timer klingen jetzt deutlich verschieden",
-    "Text im Textfeld springt beim Verlassen nicht mehr nach links",
-    "Knopf „Apps nicht mehr pausieren“ entfernt"
+    "Bilder in Notizen bearbeiten: zuschneiden, drehen, spiegeln, Licht und Farbe, Filter, Rahmen, Hintergrund entfernen",
+    "„Handschrift verschönern“ wirkt jetzt auch bei Formeln und auf PDF-Seiten",
+    "Strg + F und andere Tasten gelten nur in der zuletzt bearbeiteten Hälfte",
+    "Bilder erscheinen beim Verschieben nicht mehr doppelt",
+    "Kleinere, blassere Zoomanzeige",
+    "Kommazahlen bleiben im Rechner Kommazahlen"
   ]
 }
