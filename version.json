@@ -1,14 +1,12 @@
 {
-  "code": 31,
-  "name": "0.20",
-  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.20.apk",
-  "sha256": "f97d94b756d2c48738c42f02d3613822b39c2e09b9c6dd211b9e86bbb014d018",
-  "size": 52069419,
+  "code": 32,
+  "name": "0.21",
+  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.21.apk",
+  "sha256": "3508d5f84fec38437e5381bab82cdb6120d1c87994124eaaeebcb971c5dbf349",
+  "size": 52530439,
   "news": [
-    "App und Transkript in 50 Sprachen (Einstellungen, Sprache)",
-    "58 Diagramme für den Maschinenbau unter Plus, Formen und Diagramme",
-    "Formen werden besser erkannt",
-    "Handschrift lässt sich verschönern",
-    "Aufnahmen, Transkripte und Zusammenfassungen vom Plaud Note Pro landen in einer Notiz"
+    "Word-Modus: echte Word-Dateien anlegen, öffnen und speichern",
+    "Formatvorlagen, Tabellen, Bilder, Formeln, Stift, Verzeichnisse, Fußnoten, Quellen",
+    "Kommentare, Änderungen verfolgen, Rechtschreibung und PDF"
   ]
 }
