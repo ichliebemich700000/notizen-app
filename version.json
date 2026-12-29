@@ -1,12 +1,14 @@
 {
-  "code": 30,
-  "name": "0.19.5",
-  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.19.5.apk",
-  "sha256": "e761b0c1ebdcd5e4c6afc9ab03548f52089760ad1a9ae41e6bdda62e57ff77f8",
-  "size": 76073320,
+  "code": 31,
+  "name": "0.20",
+  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.20.apk",
+  "sha256": "f97d94b756d2c48738c42f02d3613822b39c2e09b9c6dd211b9e86bbb014d018",
+  "size": 52069419,
   "news": [
-    "Rechner: Tippen mit der Tastatur, sin( öffnet die Klammer, Vorschläge und Graphen",
-    "Wolfram Alpha im Rechner mit eigener kostenloser Kennung",
-    "Tastenbefehle für fast alle Funktionen, F1 zeigt sie"
+    "App und Transkript in 50 Sprachen (Einstellungen, Sprache)",
+    "58 Diagramme für den Maschinenbau unter Plus, Formen und Diagramme",
+    "Formen werden besser erkannt",
+    "Handschrift lässt sich verschönern",
+    "Aufnahmen, Transkripte und Zusammenfassungen vom Plaud Note Pro landen in einer Notiz"
   ]
 }
