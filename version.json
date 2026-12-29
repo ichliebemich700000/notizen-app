@@ -1,14 +1,12 @@
 {
-  "code": 29,
-  "name": "0.19.4",
-  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.19.4.apk",
-  "sha256": "89fe0e0159f9489b4e8521c14f07a73b4ded7b9336c23b59d0b8773b456c9f04",
-  "size": 76002112,
+  "code": 30,
+  "name": "0.19.5",
+  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.19.5.apk",
+  "sha256": "e761b0c1ebdcd5e4c6afc9ab03548f52089760ad1a9ae41e6bdda62e57ff77f8",
+  "size": 76073320,
   "news": [
-    "Vorlesungsfenster in Höhe, Breite und Lage einstellbar",
-    "Zoom-Meetings direkt starten",
-    "Neue Fassungen ersetzen alte Notizen von selbst",
-    "Neue Dateien landen im passenden Ordner",
-    "Drei-Punkte-Menüs als Kacheln"
+    "Rechner: Tippen mit der Tastatur, sin( öffnet die Klammer, Vorschläge und Graphen",
+    "Wolfram Alpha im Rechner mit eigener kostenloser Kennung",
+    "Tastenbefehle für fast alle Funktionen, F1 zeigt sie"
   ]
 }
