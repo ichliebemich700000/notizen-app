@@ -1,11 +1,11 @@
 {
-  "code": 36,
-  "name": "0.23.2",
-  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.23.2.apk",
-  "sha256": "470dd734ecf0a31f17de0360b02245470632e92fb005509dbc12f6176ce9de8b",
-  "size": 52745027,
+  "code": 37,
+  "name": "0.23.3",
+  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.23.3.apk",
+  "sha256": "21f9c9f5210f924d3ddb9d525ab6870db794e9a164862c1a1989338dfa6c70d3",
+  "size": 52752403,
   "news": [
-    "Pfeiltasten im Rechner überarbeitet: Das Malzeichen bleibt stehen, und der Cursor springt nie mehr in sin oder sqrt",
-    "Rücktaste und Entf lösen Formeln nicht mehr auf"
+    "Antworten von Wolfram Alpha erscheinen als richtige Formeln: Summen, Integrale, Brüche, Wurzeln und Hochzahlen",
+    "Häufige Überschriften von Wolfram Alpha auf Deutsch"
   ]
 }
