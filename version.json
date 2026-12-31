@@ -1,11 +1,11 @@
 {
-  "code": 35,
-  "name": "0.23.1",
-  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.23.1.apk",
-  "sha256": "205d45bef530db63fff5562c44681d77879e7d67e734109d8d6287681659fbba",
-  "size": 52742391,
+  "code": 36,
+  "name": "0.23.2",
+  "url": "https://raw.githubusercontent.com/ichliebemich700000/notizen-app/apk/Notizen-0.23.2.apk",
+  "sha256": "470dd734ecf0a31f17de0360b02245470632e92fb005509dbc12f6176ce9de8b",
+  "size": 52745027,
   "news": [
-    "Word-, Excel- und PowerPoint-Dateien aus WhatsApp und anderen Apps durch Antippen öffnen",
-    "Große Word-Dokumente öffnen viel schneller"
+    "Pfeiltasten im Rechner überarbeitet: Das Malzeichen bleibt stehen, und der Cursor springt nie mehr in sin oder sqrt",
+    "Rücktaste und Entf lösen Formeln nicht mehr auf"
   ]
 }
